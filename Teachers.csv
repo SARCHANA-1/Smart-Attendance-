@@ -1,0 +1,33 @@
+Teacher_ID,Teacher_Name,Phone,Department,Desigination,Subject,Semester,Password,Email
+F001,Akangjungshi Jamir,9876543201,CSE,Asst. Prof,Information Technology,1st,1234,akangjungshi1990@gmail.com
+F002,Imlitoshi Jamir,9876543202,CSE,Asst. Prof,Information Technology,2nd,1677,imlitoshi1990@gmail.com
+F003,Nore Kruse ,9876543203,CSE,Asst. Prof,Artifical Intelligence And Machine Learning,3rd,5677,nore1990@gmail.com
+F004,Ben Tzudir,9876543204,CSE,Asst. Prof,Artifical Intelligence And Machine Learning,4th,9820,ben1990@gmail.com
+F005,Neha Gupta,9876543205,CSE,Proffesor,Web Development,5th,7846,neha1990@gmail.com
+F006,Suman Roy,9876543206,CSE,Proffesor,Web Development,6th,1362,suman1990@gmail.com
+F007,Kavita Das,9876543207,CSE,Proffesor,Networking,7th,4545,kavita1990@gmail.com
+F008,Sarchu Devi,9876543208,CSE,Proffesor,Networking,8th,7985,sarchu1990@gmail.com
+F009,Deepak Verma,9876543209,ECE,Asst. Prof,Database Management System,1st,4585,deepak1990@gmail.com
+F010,Pooja Mishra,9876543210,ECE,Asst. Prof,Database Management System,2nd,1455,pooja1990@gmail.com
+F011,Arjun Das,9876543211,ECE,Asst. Prof,Digital Electronics,3rd,8956,arjun1990@gmail.com
+F012,Sneha Roy,9876543212,ECE,Asst. Prof,Digital Electronics,4th,7855,sneha1990@gmail.com
+F013,Swati Kumar ,9876543213,ECE,Proffesor,Manage Circuits,5th,5156,swati1990@gmail.com
+F014,Nisha Patel,9876543214,ECE,Proffesor,Manage Circuits,6th,4555,nisha1990@gmail.com
+F015,Vivek Singh,9876543215,ECE,Proffesor,Microprocessors,7th,2568,vivek1990@gmail.com
+F016,Mohit Aggrawal,9876543216,ECE,Proffesor,Microprocessors,8th,1455,mohit1990@gmail.com
+F017,Socket Verma ,9876543217,MechanicaL,Asst. Prof,Thermodynamics,5th,1525,socket1990@gmail.com
+F018,Abhishek Das,9876543218,MechanicaL,Asst. Prof,Thermodynamics,2nd,1458,abhishek1990@gmail.com
+F019,Komal Verma,9876543219,MechanicaL,Asst. Prof,Fluid Mechanics,3rd,4555,komal1990@gmail.com
+F020,Aosungkum Tzudir,9876543220,MechanicaL,Asst. Prof,Fluid Mechanics,4th,8966,aosungkum1990@gmail.com
+F021,Sunita Devi,9876543221,MechanicaL,Proffesor,Manufacturing Design,5th,9366,sunita1990@gmail.com
+F022,Sunil singh,9876543222,MechanicaL,Proffesor,Manufacturing Design,6th,5656,sunil1990@gmail.com
+F023,Rekha Das,9876543223,MechanicaL,Proffesor,Machine Design,5th,4565,rekha1990@gmail.com
+F024,Sanjay Kumar,9876543224,MechanicaL,Proffesor,Machine Design,8th,4965,sanjay1990@gmail.com
+F025, Jyoti Singh,9876543225,Civil,Asst. Prof,Structural Engineering,1st,1256,1990@gmail.com
+F026,Alok Mishra,9876543226,Civil,Asst. Prof,Structural Engineering,2nd,3636,alok1990@gmail.com
+F027,Meena Patel,9876543227,Civil,Asst. Prof,Surveying,3rd,3666,meena1990@gmail.com
+F028,Rakesh Roy,9876543228,Civil,Asst. Prof,Surveying,4th,8955,rakesh1990@gmail.com
+F029,Shweta Gupta,9876543229,Civil,Proffesor,Transportation Engineering,5th,2665,shweta1990@gmail.com
+F030,Seema Das,9876543230,Civil,Proffesor,Transportation Engineering,6th,5669,seema1990@gmail.com
+F031,Emien Jamir,9876543231,Civil,Proffesor,Environmental Engineering,7th,3369,emien1990@gmail.com
+F032,Siksha Panda,9876543232,Civil,Proffesor,Environmental Engineering,8th,6699,siksha1990@gmail.com

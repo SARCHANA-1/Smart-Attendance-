@@ -1,0 +1,13 @@
+Name,Date,Time,Status,Confidence,Task_Assigned
+kiki,2026-06-23,14:44:56,Present,0.90,All Tasks 
+sarchu,2026-06-23,14:56:54,Present,0.97,All Tasks
+ben,2026-06-23,15:00:44,Fraud Detected,0.95,N/A
+sarchu,2026-06-23,15:00:52,Fraud Detected,0.94,N/A
+
+lima,2026-06-23,15:09:48,Fraud Detected,0.97,N/A
+
+ang,2026-06-23,15:11:09,Fraud Detected,0.94,N/A
+
+12498_VID-20260625-WA0003,2026-06-25,14:34:11,Present,0.91,All Tasks
+
+CSE202204_My_video,2026-06-25,19:57:43,Fraud Detected,0.95,N/A
